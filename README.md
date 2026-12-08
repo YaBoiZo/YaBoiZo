@@ -1,27 +1,40 @@
-# Hi, I'm Zo
+# Hi, I'm Zo Syed
 
-AI and Software Engineering student at Centennial College in Toronto, with a Business Management diploma and a background in operations and logistics. I build local-first AI tools, agents and automation.
+**Software Engineering (AI) student at Centennial College, Toronto.** I build local-first AI tools, automation and full-stack web apps. Before tech I earned a Business Management diploma and worked in operations and logistics, so I like building things that solve real, everyday problems.
 
-## What I'm building
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://zohaib-syed-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zohaib-syed-406834231/)
+[![Zoracle](https://img.shields.io/badge/Zoracle-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zoracle.ca)
 
-- **Friday:** a personal AI assistant that runs on my own PC. Local wake word and speech-to-text (Whisper), local voice (Kokoro TTS), a searchable notes memory and scheduled jobs.
-- **The Office:** a multi-agent dev setup where several AI coding agents work in parallel on a shared task board.
-- **Content pipeline:** an automated Yu-Gi-Oh! news and short-form content system with a quality gate and performance tracking.
+## Featured projects
 
-## Public projects
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Financial Recovery**](https://github.com/YaBoiZo/Financial-Recovery) | Offline-first personal finance desktop app with a local AI advisor and paystub OCR. No data leaves your machine. | React, Electron, Ollama, Tesseract |
+| [**Full-Stack Portfolio Platform**](https://github.com/YaBoiZo/comp229-portfolio-assignment3) | Portfolio CMS with JWT auth, role-based admin dashboard, REST API, Cypress E2E tests and CI/CD. [Live](https://zohaib-syed-comp229-lab3.onrender.com/) | Next.js, Express, MongoDB, Docker |
+| [**Personal Portfolio**](https://github.com/YaBoiZo/comp229-react-portfolio) | My portfolio site. [Live](https://zohaib-syed-portfolio.vercel.app) | React, TypeScript, Vercel |
+| [**Deck Trainer**](https://github.com/YaBoiZo/Yu-Gi-Oh-Deck-Trainer) | OCR-powered study app packaged as a native desktop app for Windows and macOS. | Python, Streamlit, pywebview |
 
-- [Financial-Recovery](https://github.com/YaBoiZo/Financial-Recovery): offline-first personal finance desktop app (React, Electron) with a local AI advisor via Ollama.
-- [finance-tracker](https://github.com/YaBoiZo/finance-tracker): local-first personal finance tracker with a FastAPI backend.
-- [Yu-Gi-Oh-Deck-Trainer](https://github.com/YaBoiZo/Yu-Gi-Oh-Deck-Trainer): Python Streamlit app for quizzing yourself on deck cards, packaged as a desktop app.
-- [yugioh-deck-bot](https://github.com/YaBoiZo/yugioh-deck-bot): Python pipeline for generating deck profile videos.
-- [comp229-react-portfolio](https://github.com/YaBoiZo/comp229-react-portfolio): my React portfolio site, live at [zohaib-syed-portfolio.vercel.app](https://zohaib-syed-portfolio.vercel.app).
+## Currently building (private)
+
+- **Friday:** a personal AI assistant that runs on my own PC. Local wake word, Whisper speech-to-text, Kokoro TTS voice, a searchable notes memory and scheduled jobs.
+- **Multi-agent dev setup:** several AI coding agents working in parallel on a shared task board.
+- **Content pipeline:** automated short-form content system with a quality gate and performance tracking.
 
 ## Tech
 
-Python, TypeScript, JavaScript, React, FastAPI, Electron, Playwright, Ollama and local LLMs, Git.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=next.js)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000?logo=ollama)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-## Connect
-
-- [Zoracle](https://zoracle.ca) (my business)
-- [Portfolio](https://zohaib-syed-portfolio.vercel.app)
-- [LinkedIn](https://www.linkedin.com/in/zohaib-syed-406834231/)
+Open to internships and co-op roles in software engineering and AI.
