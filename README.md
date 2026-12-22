@@ -3,6 +3,8 @@
   <img src="assets/hero.svg" width="100%" alt="Zo Syed. I build apps that run on your own machine. Software Engineering (AI) student in Toronto.">
 </picture>
 
+<br>
+
 <p align="center">
   <a href="https://zohaib-syed-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff6b4f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/zohaib-syed-406834231/"><img src="https://img.shields.io/badge/LinkedIn-14305a?style=for-the-badge" alt="LinkedIn"></a>
@@ -37,9 +39,7 @@ Also in the works: several AI coding agents sharing one task board, and a short-
 
 ## Tech
 
-| | |
-| --- | --- |
-| **Languages** | Python, TypeScript, JavaScript, Swift |
-| **Web** | React, Next.js, Node.js, Express, FastAPI |
-| **Desktop and data** | Electron, MongoDB, Docker |
-| **AI and testing** | Ollama, Whisper, Playwright, Cypress |
+- **Languages:** Python, TypeScript, JavaScript, Swift
+- **Web:** React, Next.js, Node.js, Express, FastAPI
+- **Desktop and data:** Electron, MongoDB, Docker
+- **AI and testing:** Ollama, Whisper, Playwright, Cypress
