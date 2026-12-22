@@ -11,9 +11,11 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Financial Recovery**](https://github.com/YaBoiZo/Financial-Recovery) | Offline-first personal finance desktop app with a local AI advisor and paystub OCR. No data leaves your machine. | React, Electron, Ollama, Tesseract |
+| [**AI Usage**](https://github.com/YaBoiZo/AIUsage) | Mac menu bar app and widget that show how much of your Claude, Codex and Grok limits you have left. | Swift, SwiftUI, WidgetKit, Python |
+| [**RevGauge**](https://github.com/YaBoiZo/RevGauge) | Car-style menu bar gauges for CPU, RAM, SSD and network. Click one to see what's eating it and quit it. | Swift, AppKit |
+| [**Tuck**](https://github.com/YaBoiZo/Tuck) | Menu bar cleaner for macOS 27. One switch per app, and a shortcut to peek at everything. | Swift, SwiftUI |
 | [**Full-Stack Portfolio Platform**](https://github.com/YaBoiZo/comp229-portfolio-assignment3) | Portfolio CMS with JWT auth, role-based admin dashboard, REST API, Cypress E2E tests and CI/CD. [Live](https://zohaib-syed-comp229-lab3.onrender.com/) | Next.js, Express, MongoDB, Docker |
-| [**Personal Portfolio**](https://github.com/YaBoiZo/comp229-react-portfolio) | My portfolio site. [Live](https://zohaib-syed-portfolio.vercel.app) | React, TypeScript, Vercel |
-| [**Deck Trainer**](https://github.com/YaBoiZo/Yu-Gi-Oh-Deck-Trainer) | OCR-powered study app packaged as a native desktop app for Windows and macOS. | Python, Streamlit, pywebview |
+| [**Personal Portfolio**](https://github.com/YaBoiZo/comp229-react-portfolio) | My portfolio site. [Live](https://zohaib-syed-portfolio.vercel.app) | Next.js, React, TypeScript, Vercel |
 
 ## Currently building (private)
 
@@ -25,6 +27,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?logo=react)
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=next.js)
